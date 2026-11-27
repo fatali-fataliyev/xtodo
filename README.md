@@ -7,7 +7,7 @@
 
 ---
 
-## Preview
+## Previews
 
 
 <p><img src="./docs/previews/1.jpg" width="32%" /> <img src="./docs/previews/2.jpg" width="32%" /> <img src="./docs/previews/3.jpg" width="32%" />
